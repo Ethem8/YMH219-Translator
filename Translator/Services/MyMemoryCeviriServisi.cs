@@ -133,7 +133,10 @@ namespace Translator.Services
                         ? ayrintiOgesi.GetString()
                         : null;
 
-                    if (durum == 429)
+                    bool kotaBitti = kok.TryGetProperty("quotaFinished", out JsonElement kotaOgesi)
+                                     && kotaOgesi.ValueKind == JsonValueKind.True;
+
+                    if (durum == 429 || kotaBitti)
                     {
                         throw new CeviriHatasi("Servisin günlük ücretsiz çeviri kotası doldu. Daha sonra tekrar deneyin.");
                     }
