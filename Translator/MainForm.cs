@@ -65,6 +65,9 @@ namespace Translator
 
             _iptalKaynagi = new CancellationTokenSource();
             ArayuzuAyarla(true);
+
+            // Önceki çeviri, yeni istek başarısız olursa yanlış dilde kalmasın diye temizlenir.
+            txtHedef.Clear();
             DurumYaz("Çevriliyor...");
 
             try

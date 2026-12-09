@@ -197,7 +197,7 @@ namespace Translator
             // colZaman, colYon, colKaynak, colCeviri
             //
             colZaman.Text = "Saat";
-            colZaman.Width = 70;
+            colZaman.Width = 80;
             colYon.Text = "Diller";
             colYon.Width = 160;
             colKaynak.Text = "Kaynak metin";
