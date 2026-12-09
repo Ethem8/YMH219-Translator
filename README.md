@@ -6,11 +6,11 @@ Kullanıcının yazdığı metni seçilen dile çeviren bir Windows Forms uygula
 
 ## Kullanılan teknolojiler
 
-- C# / .NET 8 (`net8.0-windows`), Windows Forms
+- C# / .NET 10 (`net10.0-windows`), Windows Forms
 - `System.Net.Http.HttpClient`: web API çağrısı
 - `async` / `await`, `CancellationToken`: asenkron istek ve iptal
 - `System.Text.Json` (`JsonDocument`): JSON cevabını çözümleme
-- **Ek NuGet paketi yok.** Kullanılan kütüphanelerin hepsi .NET 8 ile birlikte gelir.
+- **Ek NuGet paketi yok.** Kullanılan kütüphanelerin hepsi .NET 10 ile birlikte gelir.
 
 ### Çeviri servisi: MyMemory
 
@@ -28,7 +28,7 @@ Kullanıcının yazdığı metni seçilen dile çeviren bir Windows Forms uygula
 ## Kurulum ve çalıştırma
 
 1. `git clone https://github.com/Ethem8/YMH219-Translator.git`
-2. `YMH219-Translator.sln` dosyasını Visual Studio 2022 veya 2026 ile açın.
+2. `YMH219-Translator.sln` dosyasını Visual Studio 2026 ile (.NET 10 SDK gerekir) açın.
 3. **F5** ile çalıştırın. İnternet bağlantısı gerekir.
 
 Komut satırından: `dotnet run --project Translator`
